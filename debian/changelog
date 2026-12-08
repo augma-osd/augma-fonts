@@ -1,0 +1,5 @@
+fonts-augma (0.1.0) unstable; urgency=medium
+
+  * Package the Augma font selection separately from the application.
+
+ -- huggy <augma@huggy.moe>  Tue, 08 Dec 2026 23:00:00 +0900

@@ -1,0 +1,15 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	:
+
+override_dh_auto_test:
+	:
+
+override_dh_auto_install:
+	install -d debian/fonts-augma/usr/share/augma/fonts
+	install -m644 fonts/*.ttf debian/fonts-augma/usr/share/augma/fonts/
+	install -Dm644 65-augma-fonts.conf debian/fonts-augma/etc/fonts/conf.d/65-augma-fonts.conf

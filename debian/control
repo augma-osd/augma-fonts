@@ -1,0 +1,13 @@
+Source: fonts-augma
+Section: fonts
+Priority: optional
+Maintainer: huggy <augma@huggy.moe>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: fonts-augma
+Architecture: all
+Depends: ${misc:Depends}, fontconfig
+Description: Fonts used by Augma
+ Japanese UI and ARIB subtitle fonts with Augma fontconfig settings.
